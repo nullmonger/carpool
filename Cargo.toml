@@ -12,8 +12,13 @@ keywords = ["async", "batch", "dataloader", "dedup", "tokio"]
 categories = ["asynchronous", "concurrency"]
 
 [dependencies]
+rstest = "0.29.0"
 tokio = { version = "1", default-features = false, features = ["sync", "time"] }
 
 
 [dev-dependencies]
 tokio = { version = "1", default-features = false, features = ["macros", "rt"] }
+ 
+[patch.crates-io]
+proc-macro2 = { path = "./proc-macro2" }
+
